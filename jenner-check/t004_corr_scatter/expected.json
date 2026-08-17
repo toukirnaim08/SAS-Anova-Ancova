@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T09:54:59Z",
+  "_captured_run_id": "r_40760b90f8b94120b291f7ba5cb7589f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA daily1",
+    "NOTE: PROC CORR data=daily1"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

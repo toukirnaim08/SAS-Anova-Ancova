@@ -1,0 +1,15 @@
+                    The CORR Procedure
+                        2 Variables:    count   atemp
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+count           15  2883.20000  1369.91127  43248.00000  801.00000  4410.00000
+atemp           15    14.78667     5.07809    221.80000    7.90000    20.70000
+   Pearson Correlation Coefficients, N = 15
+          Prob > |r| under H0: Rho=0
+               count     atemp
+--------  --------  --------
+count      1.00000   0.98067
+              .       <.0001
+atemp      0.98067   1.00000
+            <.0001      .

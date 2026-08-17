@@ -1,0 +1,29 @@
+                              The NPAR1WAY Procedure                              
+                 Wilcoxon Scores (Rank Sums) for Variable casual                  
+
+season           N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+--------  --------  -------------  -----------------  ----------------  ----------
+winter           5        15.0000            27.5000            4.7900      3.0000
+summer           5        40.0000            27.5000            4.7900      8.0000
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square         6.8182
+DF                      1
+Pr > Chi-Square    0.0090
+P Value            0.0090
+
+         Wilcoxon Two-Sample Test         
+
+Statistic                            Value
+--------------------------------  --------
+S                                  15.0000
+Expected Under H0                  27.5000
+Std Dev Under H0                    4.7871
+Z                                  -2.6112
+Two-Sided Pr > |Z|                  0.0090
+P Value                             0.0090
+Exact Two-Sided Pr >= |S - Mean|    0.0080
+

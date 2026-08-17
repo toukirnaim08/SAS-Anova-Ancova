@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T09:54:59Z",
+  "_captured_run_id": "r_09c5ccdc884e460baf851a38c13e252b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA mydata.daily",
+    "NOTE: PROC GLM data=mydata.daily",
+    "NOTE: PROC GLM statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
