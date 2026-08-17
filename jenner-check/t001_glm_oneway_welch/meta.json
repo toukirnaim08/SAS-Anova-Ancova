@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_glm_oneway_welch",
+  "source_file": "AonovaAncova.sas",
+  "source_blob_sha": "3b689fbfe23d8d4516b53df9984e23e04c2767eb",
+  "source_commit": "230decb8bbf944c73df5417dbb68334211204e74",
+  "notes": "One-way ANOVA (PROC GLM, casual~season) with HOVTEST WELCH, TUKEY means, two ESTIMATE contrasts, and LSMEANS PDIFF ADJUST=TUKEY \u2014 the flagship analysis block. Data: 20-row inline sample (5 obs x 4 seasons) shaped like the repo's daily.sas7bdat (season/workingday/casual/count/atemp)."
+}

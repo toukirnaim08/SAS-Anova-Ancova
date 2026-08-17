@@ -1,0 +1,98 @@
+              The GLM Procedure              
+           Class Level Information           
+
+Class       Levels  Values                   
+--------  --------  -------------------------
+season           4  fall spring summer winter
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+                              The GLM Procedure                              
+                          Dependent Variable: count                          
+
+Source                 DF  Sum of Squares     Mean Square   F Value    Pr > F
+---------------  --------  --------------  --------------  --------  --------
+Model                   4  51535040.90185  12883760.22546    264.77    <.0001
+Error                  15    729912.89815     48660.85988                    
+Corrected Total        19  52264953.80000                                    
+
+R-Square  Coeff Var    Root MSE   count Mean
+--------  ---------  ----------  -----------
+0.986034    6.23864  220.592067  3535.900000
+
+Source          DF    Type III SS   Mean Square   F Value    Pr > F
+--------  --------  -------------  ------------  --------  --------
+season           3  1066040.20606  355346.73535      7.30    0.0030
+atemp            1   401632.30185  401632.30185      8.25    0.0116
+
+                     Parameter Estimates                      
+
+Parameter         Estimate  Standard Error   t Value  Pr > |t|
+-------------  -----------  --------------  --------  --------
+Intercept      -1321.97278      1914.86954     -0.69    0.5005
+season spring    383.82951       431.08729      0.89    0.3873
+season summer   -612.88129       687.78667     -0.89    0.3870
+season winter    142.76857      1129.86200      0.13    0.9011
+atemp            272.51849        94.85747      2.87    0.0116
+
+    Least Squares Means for season    
+
+season    count LSMEAN  Standard Error
+--------  ------------  --------------
+fall         3557.4708        235.5566
+spring       3941.3003        217.6276
+summer       2944.5895        892.8584
+winter       3700.2394        912.6592
+
+              The GLM Procedure              
+           Class Level Information           
+
+Class       Levels  Values                   
+--------  --------  -------------------------
+season           4  fall spring summer winter
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+                             The GLM Procedure                              
+                         Dependent Variable: count                          
+
+Source                 DF  Sum of Squares    Mean Square   F Value    Pr > F
+---------------  --------  --------------  -------------  --------  --------
+Model                   7  51896944.93141  7413849.27592    241.75    <.0001
+Error                  12    368008.86859    30667.40572                    
+Corrected Total        19  52264953.80000                                   
+
+R-Square  Coeff Var    Root MSE   count Mean
+--------  ---------  ----------  -----------
+0.992959    4.95266  175.121117  3535.900000
+
+Source              DF   Type III SS   Mean Square   F Value    Pr > F
+------------  --------  ------------  ------------  --------  --------
+season               3  319260.36024  106420.12008      3.47    0.0508
+atemp                1  219095.17297  219095.17297      7.14    0.0203
+season:atemp         3  361904.02956  120634.67652      3.93    0.0362
+
+                        Parameter Estimates                         
+
+Parameter               Estimate  Standard Error   t Value  Pr > |t|
+-------------------  -----------  --------------  --------  --------
+Intercept            -4351.29032      3545.51386     -1.23    0.2433
+season spring         2893.38930      4377.07327      0.66    0.5211
+season summer        -1506.75466      4736.42426     -0.32    0.7559
+season winter         7827.15942      3855.58361      2.03    0.0651
+atemp                  422.78226       175.82583      2.40    0.0332
+season spring:atemp   -117.49216       238.91725     -0.49    0.6318
+season summer:atemp     -6.34627       210.18842     -0.03    0.9764
+season winter:atemp   -708.42603       252.62554     -2.80    0.0159
+
+    Least Squares Means for season    
+
+season    count LSMEAN  Standard Error
+--------  ------------  --------------
+fall         3218.6260        404.1480
+spring       4008.3183        339.9462
+summer       1598.2413       1080.2709
+winter      -1638.5827       1736.8308
+

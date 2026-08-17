@@ -1,0 +1,106 @@
+              The GLM Procedure              
+           Class Level Information           
+
+Class       Levels  Values                   
+--------  --------  -------------------------
+season           4  fall spring summer winter
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+                             The GLM Procedure                             
+                        Dependent Variable: casual                         
+
+Source                 DF  Sum of Squares   Mean Square   F Value    Pr > F
+---------------  --------  --------------  ------------  --------  --------
+Model                   3    536925.00000  178975.00000     23.76    <.0001
+Error                  16    120528.00000    7533.00000                    
+Corrected Total        19    657453.00000                                  
+
+R-Square  Coeff Var   Root MSE  casual Mean
+--------  ---------  ---------  -----------
+0.816674   34.78672  86.792857   249.500000
+
+Source          DF     Type I SS   Mean Square   F Value    Pr > F
+--------  --------  ------------  ------------  --------  --------
+season           3  536925.00000  178975.00000     23.76    <.0001
+
+Source          DF   Type III SS   Mean Square   F Value    Pr > F
+--------  --------  ------------  ------------  --------  --------
+season           3  536925.00000  178975.00000     23.76    <.0001
+
+                     Parameter Estimates                     
+
+Parameter        Estimate  Standard Error   t Value  Pr > |t|
+-------------  ----------  --------------  --------  --------
+Intercept       276.00000        38.81495      7.11    <.0001
+season spring   -76.00000        54.89262     -1.38    0.1852
+season summer   213.00000        54.89262      3.88    0.0013
+season winter  -243.00000        54.89262     -4.43    0.0004
+
+                           Estimate Results                            
+
+Label                      Estimate  Standard Error   t Value  Pr > |t|
+-----------------------  ----------  --------------  --------  --------
+Summer vs others          958.00000       134.45892      7.12    <.0001
+Winter vs fall & spring  -410.00000        95.07681     -4.31    0.0005
+
+        Means for Effect: season        
+
+Level          Mean    Std Dev         N
+--------  ---------  ---------  --------
+fall      276.00000   92.83049         5
+spring    200.00000   94.00798         5
+summer    489.00000  111.04053         5
+winter     33.00000   18.62794         5
+
+Tukey's Studentized Range (HSD) Test for casual 
+
+                                                
+-----------------------------------  -----------
+Alpha                                       0.05
+Error Degrees of Freedom                      16
+Error Mean Square                    7533.000000
+Critical Value of Studentized Range      4.04609
+Minimum Significant Difference          157.0489
+
+Means with the same letter are not significantly different.
+
+Tukey Grouping      Mean         N  season  
+--------------  --------  --------  --------
+A               489.0000         5  summer  
+B               276.0000         5  fall    
+B               200.0000         5  spring  
+C                33.0000         5  winter  
+
+Levene's Test for Homogeneity of Variance
+
+Statistic    Pr > F
+---------  --------
+   6.9250    0.0034
+
+  Welch's ANOVA   
+
+ F Value    Pr > F
+--------  --------
+ 34.5961    0.0001
+
+            Least Squares Means for season            
+
+season    casual LSMEAN  Standard Error  LSMEAN Number
+--------  -------------  --------------  -------------
+fall           276.0000         38.8149              1
+spring         200.0000         38.8149              2
+summer         489.0000         38.8149              3
+winter          33.0000         38.8149              4
+
+     Least Squares Means for effect season      
+      Pr > |t| for H0: LSMean(i)=LSMean(j)      
+
+i/j              1         2         3         4
+--------  --------  --------  --------  --------
+1                     0.5262    0.0065    0.0022
+2           0.5262              0.0004    0.0352
+3           0.0065    0.0004              <.0001
+4           0.0022    0.0352    <.0001          
+

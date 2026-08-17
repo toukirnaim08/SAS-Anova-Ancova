@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_corr_scatter",
+  "source_file": "AonovaAncova.sas",
+  "source_blob_sha": "3b689fbfe23d8d4516b53df9984e23e04c2767eb",
+  "source_commit": "230decb8bbf944c73df5417dbb68334211204e74",
+  "notes": "PROC CORR PLOTS=SCATTER between count and atemp on the non-summer subset (where not(season='summer')), matching the original's '2nd' analysis block. Same inline sample as t001."
+}

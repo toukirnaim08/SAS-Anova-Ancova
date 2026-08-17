@@ -1,0 +1,108 @@
+               The GLM Procedure               
+            Class Level Information            
+
+Class         Levels  Values                   
+----------  --------  -------------------------
+season             4  fall spring summer winter
+workingday         2  0 1                      
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+                            The GLM Procedure                             
+                        Dependent Variable: casual                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   7    656357.50000  93765.35714   1027.10    <.0001
+Error                  12      1095.50000     91.29167                    
+Corrected Total        19    657453.00000                                 
+
+R-Square  Coeff Var  Root MSE  casual Mean
+--------  ---------  --------  -----------
+0.998334    3.82953  9.554667   249.500000
+
+Source                   DF     Type I SS   Mean Square   F Value    Pr > F
+-----------------  --------  ------------  ------------  --------  --------
+season                    3  536925.00000  178975.00000   1960.47    <.0001
+workingday                1   98900.20833   98900.20833   1083.34    <.0001
+season:workingday         3   20532.29167    6844.09722     74.97    <.0001
+
+Source                   DF   Type III SS   Mean Square   F Value    Pr > F
+-----------------  --------  ------------  ------------  --------  --------
+season                    3  552067.29167  184022.43056   2015.76    <.0001
+workingday                1   98900.20833   98900.20833   1083.34    <.0001
+season:workingday         3   20532.29167    6844.09722     74.97    <.0001
+
+                           Parameter Estimates                            
+
+Parameter                     Estimate  Standard Error   t Value  Pr > |t|
+--------------------------  ----------  --------------  --------  --------
+Intercept                    377.50000         6.75617     55.87    <.0001
+season spring                -75.00000         9.55467     -7.85    <.0001
+season summer                232.50000         9.55467     24.33    <.0001
+season winter               -325.00000         9.55467    -34.01    <.0001
+workingday 1                -169.16667         8.72218    -19.40    <.0001
+season spring:workingday 1    -1.66667        12.33502     -0.14    0.8948
+season summer:workingday 1   -32.50000        12.33502     -2.63    0.0218
+season winter:workingday 1   136.66667        12.33502     11.08    <.0001
+
+            Least Squares Means for season            
+
+season    casual LSMEAN  Standard Error  LSMEAN Number
+--------  -------------  --------------  -------------
+fall           292.9167          4.3611              1
+spring         217.0833          4.3611              2
+summer         509.1667          4.3611              3
+winter          36.2500          4.3611              4
+
+     Least Squares Means for effect season      
+      Pr > |t| for H0: LSMean(i)=LSMean(j)      
+
+i/j              1         2         3         4
+--------  --------  --------  --------  --------
+1                     <.0001    <.0001    <.0001
+2           <.0001              <.0001    <.0001
+3           <.0001    <.0001              <.0001
+4           <.0001    <.0001    <.0001          
+
+   Least Squares Means for workingday    
+
+workingday  casual LSMEAN  Standard Error
+----------  -------------  --------------
+0                335.6250          3.3781
+1                192.0833          2.7582
+
+Differences of Least Squares Means for workingday (Adjustment for Multiple Comparisons: Tukey)
+
+Comparison  Estimate  Standard Error   t Value  Pr > |t|     Adj P
+----------  --------  --------------  --------  --------  --------
+0 - 1       143.5417          4.3611     32.91    <.0001    <.0001
+
+            Least Squares Means for season*workingday             
+
+season    workingday  casual LSMEAN  Standard Error  LSMEAN Number
+--------  ----------  -------------  --------------  -------------
+fall      0                377.5000          6.7562              1
+spring    0                302.5000          6.7562              2
+summer    0                610.0000          6.7562              3
+winter    0                 52.5000          6.7562              4
+fall      1                208.3333          5.5164              5
+spring    1                131.6667          5.5164              6
+summer    1                408.3333          5.5164              7
+winter    1                 20.0000          5.5164              8
+
+                    Least Squares Means for effect season*workingday                    
+                          Pr > |t| for H0: LSMean(i)=LSMean(j)                          
+
+i/j              1         2         3         4         5         6         7         8
+--------  --------  --------  --------  --------  --------  --------  --------  --------
+1                     <.0001    <.0001    <.0001    <.0001    <.0001    0.0041    <.0001
+2           <.0001              <.0001    <.0001    <.0001    <.0001    <.0001    <.0001
+3           <.0001    <.0001              <.0001    <.0001    <.0001    <.0001    <.0001
+4           <.0001    <.0001    <.0001              <.0001    <.0001    <.0001    0.0029
+5           <.0001    <.0001    <.0001    <.0001              <.0001    <.0001    <.0001
+6           <.0001    <.0001    <.0001    <.0001    <.0001              <.0001    <.0001
+7           0.0041    <.0001    <.0001    <.0001    <.0001    <.0001              <.0001
+8           <.0001    <.0001    <.0001    0.0029    <.0001    <.0001    <.0001          
+

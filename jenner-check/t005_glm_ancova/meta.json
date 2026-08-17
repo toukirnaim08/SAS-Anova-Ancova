@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_glm_ancova",
+  "source_file": "AonovaAncova.sas",
+  "source_blob_sha": "3b689fbfe23d8d4516b53df9984e23e04c2767eb",
+  "source_commit": "230decb8bbf944c73df5417dbb68334211204e74",
+  "notes": "ANCOVA: PROC GLM modeling count on season with atemp as a continuous covariate (SS3), plus the season|atemp interaction model, both with LSMEANS ADJUST=TUKEY. Same inline sample as t001."
+}

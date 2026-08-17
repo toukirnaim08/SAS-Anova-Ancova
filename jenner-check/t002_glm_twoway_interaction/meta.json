@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_glm_twoway_interaction",
+  "source_file": "AonovaAncova.sas",
+  "source_blob_sha": "3b689fbfe23d8d4516b53df9984e23e04c2767eb",
+  "source_commit": "230decb8bbf944c73df5417dbb68334211204e74",
+  "notes": "Two-way GLM with season|workingday interaction on casual, plus LSMEANS for both main effects and the interaction, PDIFF ADJUST=TUKEY. Same inline sample as t001."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_npar1way_wilcoxon",
+  "source_file": "AonovaAncova.sas",
+  "source_blob_sha": "3b689fbfe23d8d4516b53df9984e23e04c2767eb",
+  "source_commit": "230decb8bbf944c73df5417dbb68334211204e74",
+  "notes": "Nonparametric PROC NPAR1WAY WILCOXON DSCF comparing casual between summer and winter (subsetting logic from the original's summer-vs-winter block). Same inline sample as t001, filtered to two seasons."
+}
